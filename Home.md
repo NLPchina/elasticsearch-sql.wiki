@@ -15,13 +15,12 @@ You can also use ES functions in SQL.
 <img src="https://cloud.githubusercontent.com/assets/9518816/5555009/ebe4b53c-8c93-11e4-88ad-96d805cc698f.png" alt="Web frontend overview" width ="75%" height = "55%"/>
 
 ### Guides:
-* Installation Guide
-* Testing Guide
-* Building Guide
+* [[Installation Guide|Installation Guide]]
+* [[Building and testing Guide|Building and Testing Guide]]
 
 ### Features:
-* All Supported basic queries
-* Geographic queries
-* Aggregations 
-* Extra elasticsearch features 
-* Limited join support
+* [[Basic Queries And Conditions|Basic Queries And Conditions]]
+* [[Geographic queries|Geographic Queries]]
+* [[Aggregations|Aggregations]]
+* [[Beyond SQL Features|Beyond SQL Features]]
+* [[Limited join support|Join]]
