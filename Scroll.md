@@ -3,10 +3,11 @@ In elasticsearch-sql you can use the scan & scroll feature to retrieve large num
 Read about Scan and scroll on [elasticsearch official guide](https://www.elastic.co/guide/en/elasticsearch/guide/current/scan-scroll.html)
 ### How to use?
 If you want to use scroll on your queries simply add this hint <br>
- `SELECT /*! USE_SCROLL*/ firstname , balance FROM accounts`
+ `SELECT /*! USE_SCROLL*/ firstname , balance FROM accounts` <br>
 This will cause a scroll with default values 10k,10k to start <br>
 You can specify the values like this:<br>
- `SELECT /*! USE_SCROLL(100,30000)*/ firstname , balance FROM accounts`
+   `SELECT /*! USE_SCROLL(100,30000)*/ firstname , balance FROM accounts` 
+
 The first value is number of documents per shard in each scroll <br>
 The second value is the how long keep the search context open (in milliseconds)
 
