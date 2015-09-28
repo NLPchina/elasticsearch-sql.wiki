@@ -23,4 +23,5 @@ You can also use ES functions in SQL.
 * [[Geographic queries|Geographic Queries]]
 * [[Aggregations|Aggregations]]
 * [[Beyond SQL Features|Beyond SQL Features]]
+* [[Scan and scroll|Scroll]]
 * [[Limited join support|Join]]
