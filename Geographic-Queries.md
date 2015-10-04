@@ -45,6 +45,7 @@ GEO_CELL(fieldName,longitude,latitude,precision,neighbors(optional))
 GeoHash aggregation support
 * [elastic api](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-geohashgrid-aggregation.html)
 * Syntax <br>
-GROUP BY geohash_grid(field=fieldName,precision=requiredPrecision)
+GROUP BY geohash_grid(field=fieldName,precision=requiredPrecision,'alias'='yourAlias')
+* alias is optional
 * example - will show you geohash to count <br>
 `SELECT count(*) FROM location GROUP BY geohash_grid(field='center',precision=5)`
