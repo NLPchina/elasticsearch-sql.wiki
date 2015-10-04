@@ -21,10 +21,12 @@ We support several elasticsearch aggregations
   `SELECT COUNT(age) FROM bank GROUP BY range(age, 20,25,30,35,40)`
 3. date histogram aggregation
  * put fieldName and interval <br>
+ * alias is optional
  * example<br>
-  `SELECT online FROM online GROUP BY date_histogram(field='insert_time','interval'='1d')`
+  `SELECT online FROM online GROUP BY date_histogram(field='insert_time','interval'='1d','alias'='yourAlias')`
 4. date range aggregation
  * put your fieldName and special intervals with format <br>
+ * alias is optional
  * example<br>
-  `SELECT online FROM online GROUP BY date_range(field='insert_time','format'='yyyy-MM-dd' ,'2014-08-18','2014-08-17','now-8d','now-7d','now-6d','now')`
+  `SELECT online FROM online GROUP BY date_range('alias'='yourAlias',field='insert_time','format'='yyyy-MM-dd' ,'2014-08-18','2014-08-17','now-8d','now-7d','now-6d','now')`
   
