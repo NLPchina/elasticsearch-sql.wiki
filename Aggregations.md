@@ -8,6 +8,9 @@ We support several elasticsearch aggregations
 * count
 * avg
 * stats
+* percentiles
+* extended_stats <br>
+just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
 
 ####buckets
 1. terms aggregation 
