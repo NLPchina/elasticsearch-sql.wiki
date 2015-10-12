@@ -17,17 +17,25 @@ just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
  * Use group by fieldName , you can also put multiple fields
  * examples<br>
  `SELECT COUNT(*) FROM account GROUP BY gender  `<br>
- `SELECT COUNT(*) FROM account GROUP BY gender, age` 
-2. range aggregation
+ `SELECT COUNT(*) FROM account GROUP BY gender, age`
+2. multiple aggregations
+ * Use group by (fieldName),(fieldName, fieldName)
+ * Each field in parenthesis is given its own aggregation
+ * Each list of fields in parenthesis is its own aggregation with sub aggregations
+ * examples<br>
+ `SELECT * FROM account GROUP BY (gender),(age)`<br>
+ `SELECT * FROM account GROUP BY (gender, state),(age)`<br>
+ `SELECT * FROM account GROUP BY (gender, state, age),(state),(age)`
+3. range aggregation
  * put fieldName followed by your ranges<br>
  * example , if you want to range: age with groups 20-25,25-30,30-35,35-40<br>
   `SELECT COUNT(age) FROM bank GROUP BY range(age, 20,25,30,35,40)`
-3. date histogram aggregation
+4. date histogram aggregation
  * put fieldName and interval <br>
  * alias is optional
  * example<br>
   `SELECT online FROM online GROUP BY date_histogram(field='insert_time','interval'='1d','alias'='yourAlias')`
-4. date range aggregation
+5. date range aggregation
  * put your fieldName and special intervals with format <br>
  * alias is optional
  * example<br>
