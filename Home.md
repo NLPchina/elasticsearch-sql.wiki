@@ -25,3 +25,4 @@ You can also use ES functions in SQL.
 * [[Beyond SQL Features|Beyond SQL Features]]
 * [[Scan and scroll|Scroll]]
 * [[Limited join support|Join]]
+* [[Show Commands|Show Commands]]
