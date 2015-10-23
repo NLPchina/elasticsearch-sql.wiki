@@ -4,11 +4,22 @@ Read about how to turn this option on and more about it [here](https://www.elast
 
 Will be available on 1.4.5
 
-###Syntax
-1. `select script('fieldReturnName','yourGroovyScript') ,moreFields from indexName where ...`
-2. `select script('fieldReturnName','language','yourLangScript') `
+###Syntax And Examples
+1. for simple binary operation script (works with fields and literals) just use: <br> `select field1 + field2 from indexName where.. `  <br>
+`select field1 - 3 from indexName where.. ` <br>
+or in aggregation <br>
+`select avg(insertion_time - recieved_time) from dataIndex `
+2. for more complex script: <br>
+`select script('fieldReturnName','yourGroovyScript') ,moreFields from indexName where ...`
+3. if you want to change the language use: <br>
+`select script('fieldReturnName','language','yourLangScript') `
 
 **To escape ' just use \'**
 
 ####Web UI support
+ * simple binaryOperator script
+![image](https://cloud.githubusercontent.com/assets/2933669/10697905/fb476c8e-79b6-11e5-929a-a0ac2e84956e.png)
+ * Metric aggregation script
+![image](https://cloud.githubusercontent.com/assets/2933669/10697770/3edd145e-79b6-11e5-8442-9da297599a75.png)
+ * full select field script
 ![image](https://cloud.githubusercontent.com/assets/2933669/10680007/b6d7317a-7924-11e5-8046-c1df3e3b358a.png)
