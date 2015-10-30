@@ -9,6 +9,7 @@ We support several elasticsearch aggregations
 * avg
 * stats
 * percentiles
+* scripted_metric
 * extended_stats <br>
 just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
 
