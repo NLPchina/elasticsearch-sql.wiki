@@ -26,3 +26,4 @@ You can also use ES functions in SQL.
 * [[Scan and scroll|Scroll]]
 * [[Limited join support|Join]]
 * [[Show Commands|Show Commands]]
+* [[Script Fields|Script Fields]]
