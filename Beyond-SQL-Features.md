@@ -6,6 +6,7 @@
 5. ES PERCENTILES
 4. ES TERMS/TERM
 5. ES IDS syntax: `IDS_QUERY(type, ids..)`
+6. ES SCRIPTED_METRIC (read about it on Aggregations page)
 
 ####examples
 `SELECT * FROM account where nickname is not missing`<br>
