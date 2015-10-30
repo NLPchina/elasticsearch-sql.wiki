@@ -9,9 +9,11 @@ We support several elasticsearch aggregations
 * avg
 * stats
 * percentiles
-* scripted_metric
 * extended_stats <br>
 just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
+* scripted_metric (read below on how to use)
+
+
 
 ####buckets
 1. terms aggregation 
@@ -42,3 +44,13 @@ just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
  * example<br>
   `SELECT online FROM online GROUP BY date_range('alias'='yourAlias',field='insert_time','format'='yyyy-MM-dd' ,'2014-08-18','2014-08-17','now-8d','now-7d','now-6d','now')`
   
+
+
+#### Scripted metric example:
+ You can write your own metric agg!<br>
+ Works only when enabled on elastic configuration. read more about it  [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-metrics-scripted-metric-aggregation.html)<br>
+Syntax:<br>
+`SELECT scripted_metric('map_script'='yourMapScript','init_script'='yourInitScript','combine_script'='yourCombineScript','reduce_script'='yourReduceScript',) FROM index` <br>
+You can use x_script_file or x_script_id if you usually store them. <br>
+**example:**
+![image](https://cloud.githubusercontent.com/assets/2933669/10857835/1d86cfd6-7f59-11e5-965e-98db5f2a893e.png)
