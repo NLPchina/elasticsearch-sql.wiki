@@ -2,7 +2,6 @@
 Read about how to turn this option on and more about it [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-script-fields.html)
 
 
-Will be available on 1.4.5
 
 ###Syntax And Examples
 1. for simple binary operation script (works with fields and literals) just use: <br> `select field1 + field2 from indexName where.. `  <br>
