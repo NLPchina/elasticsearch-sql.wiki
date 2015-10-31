@@ -59,6 +59,6 @@ You must provide map_script. <br>
 `select scripted_metric(`<br>
      `'init_script' = '_agg["concat"]=[] ',`<br>
      `'map_script'='_agg.concat.add(doc["name.firstname"].value)' ,`<br>
-      `'combine_script'='return _agg.concat.join(";");',			<br>	`
+      `'combine_script'='return _agg.concat.join(";");',` <br>
      `'reduce_script'='_aggs.removeAll(""); return _aggs.join(";")') as all_characters `<br>
 `from got/chars`
