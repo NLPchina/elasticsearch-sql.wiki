@@ -55,13 +55,10 @@ You can use x_script_file or x_script_id if you usually store them. <br>
 You must provide map_script. <br>
 
 **example: CONCAT string implementation**
-![image](https://cloud.githubusercontent.com/assets/2933669/10862496/f84e1828-7fb2-11e5-882c-bf8affeb5026.png)
-`select scripted_metric('init_script' = '_agg["concat"]="" ',`
-  `'map_script'=' if(_agg.concat!=""){ _agg["concat"]+= ";" } ; _agg["concat"]+=doc["name.firstname"].value' ,`
-  `'reduce_script'='concat = "";for (a in _aggs){ `
-					   `if(a.concat!=""){`
-					   		`if(concat!=""){concat+=";"};`
-					   		`concat=concat+a.concat};`
-					   	`};`
-					   `return concat;') as all_characters `
+![image](https://cloud.githubusercontent.com/assets/2933669/10862642/89acbc7e-7fb9-11e5-9268-cc00c2a03c4d.png)
+`select scripted_metric(`<br>
+     `'init_script' = '_agg["concat"]=[] ',`<br>
+     `'map_script'='_agg.concat.add(doc["name.firstname"].value)' ,`<br>
+      `'combine_script'='return _agg.concat.join(";");',			<br>	`
+     `'reduce_script'='_aggs.removeAll(""); return _aggs.join(";")') as all_characters `<br>
 `from got/chars`
