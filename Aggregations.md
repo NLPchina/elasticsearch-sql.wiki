@@ -52,5 +52,16 @@ just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
 Syntax:<br>
 `SELECT scripted_metric('map_script'='yourMapScript','init_script'='yourInitScript','combine_script'='yourCombineScript','reduce_script'='yourReduceScript',) FROM index` <br>
 You can use x_script_file or x_script_id if you usually store them. <br>
-**example:**
-![image](https://cloud.githubusercontent.com/assets/2933669/10857835/1d86cfd6-7f59-11e5-965e-98db5f2a893e.png)
+You must provide map_script. <br>
+
+**example: CONCAT string implementation**
+![image](https://cloud.githubusercontent.com/assets/2933669/10862496/f84e1828-7fb2-11e5-882c-bf8affeb5026.png)
+`select scripted_metric('init_script' = '_agg["concat"]="" ',`
+  `'map_script'=' if(_agg.concat!=""){ _agg["concat"]+= ";" } ; _agg["concat"]+=doc["name.firstname"].value' ,`
+  `'reduce_script'='concat = "";for (a in _aggs){ `
+					   `if(a.concat!=""){`
+					   		`if(concat!=""){concat+=";"};`
+					   		`concat=concat+a.concat};`
+					   	`};`
+					   `return concat;') as all_characters `
+`from got/chars`
