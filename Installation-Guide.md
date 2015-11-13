@@ -28,4 +28,6 @@ from here:
 https://github.com/NLPchina/elasticsearch-sql/releases/download/1.4.6/elasticsearch-sql-1.4.6.zip
 
 save it to your computer and run:
+````
 ./bin/plugin -u file:///home/yourFolder/elasticsearch-sql-1.4.6.zip --install sql
+````
