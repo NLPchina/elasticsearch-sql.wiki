@@ -22,5 +22,4 @@ Clicking on this button will scroll you till the end (one scroll at a time)
 
 ### Need to know
  * The combination of limit and use_scroll hint is not supported
- * The combination of scrolling and order is not supported
  * On scan & scroll the first result only returns a scrollId and the total number of hits matching the query.
