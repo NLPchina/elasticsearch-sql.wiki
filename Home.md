@@ -27,3 +27,4 @@ You can also use ES functions in SQL.
 * [[Limited join support|Join]]
 * [[Show Commands|Show Commands]]
 * [[Script Fields|Script Fields]]
+* [[NestedTypes support|NestedTypes queries]]
