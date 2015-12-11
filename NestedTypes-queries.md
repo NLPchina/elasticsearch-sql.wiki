@@ -12,7 +12,7 @@ SELECT * FROM myIndex where nested(comments.message)='hello'
 ```
  If you want to specify the path implicitly use:<br>
  ```sql 
-SELECT * FROM myIndex where nested('comments',comments.message)='hello'
+SELECT * FROM myIndex where nested(comments.message,'comments')='hello'
 ```
 
 * Complex Query (more than one field)<br>
