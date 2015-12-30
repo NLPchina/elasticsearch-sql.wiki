@@ -40,3 +40,26 @@ the value  should be the nested path.
 select count(*) from index
 group by date_histogram('field'='message.date','interval'='1d','alias'='day', 'nested' ='message')
 ```
+###Reverse nested aggregations
+Read about the need for reverse-nested aggregation [here](https://www.elastic.co/guide/en/elasticsearch/reference/2.0/search-aggregations-bucket-reverse-nested-aggregation.html)
+use it like you use nested aggregation<br>
+Be sure you know where to jump <br>
+examples:
+* jump back to root
+```sql
+SELECT sum(reverse_nested(someField)) alias FROM index GROUP BY nested(message.info)
+```
+ * jump to another nested object which is inside your current nested path
+```sql
+SELECT sum(reverse_nested(message.otherField,'message')) alias FROM index GROUP BY nested(message.info)
+```
+ * jump to another nested object which is outside your current nested path (jumps back to root and do a nested agg)
+```sql
+SELECT sum(reverse_nested(otherNested.otherField,'~otherNested')) alias FROM index GROUP BY nested(message.info)
+```
+
+* use it on buckets with the 'reverse_nested' on which you should add the path
+```sql
+SELECT COUNT(*) FROM index GROUP BY  nested(message.info),histogram('field'='comment.likes','reverse_nested'='~comment','interval'='2' , 'alias' = 'someAlias' )
+```
+
