@@ -12,9 +12,9 @@ SELECT insert_time FROM elast*/online where script('doc["insert_time"].date.hour
 SELECT insert_time FROM elast*/online where script('doc[field].date.hourOfDay==x','x'=16,'field'='insert_time')
 ```
 ### Files or Indexed script support
-**Importent! this feature only works on elastic2.x plugin versions. **
-Just add the **'script_type'='file'** or **'script_type'='indexed'** to your parameters
-example:
+**Importent! this feature only works on elastic2.x plugin versions.** <br>
+Just add the 'script_type'='file' or 'script_type'='indexed' to your parameters <br><br>
+Example:
 ```sql
 SELECT insert_time FROM elast*/online where script('hour','x'=16,'field'='insert_time','script_type'='file')
 ```
