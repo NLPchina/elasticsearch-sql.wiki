@@ -1,5 +1,7 @@
 # CSV result  - Rest API
-** warning! this is an experimental feature . that means that not all cases tested **
+**Warning!** this is an experimental feature.<br>
+That means that not all cases tested/we are not sure about this feature<br>
+but we sure want you to try it and tell us what you think about it
 ### how to use?
 When using the REST api you use something like:<br>
 `http://xxxx:9200/_sql?sql=select field from index` <br>
