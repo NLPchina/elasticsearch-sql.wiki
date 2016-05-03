@@ -32,8 +32,14 @@ The basic query syntax is:<br>
 *  SQL min()
 *  SQL sum()
 
+####SQL Fields
+Fields can be listed out by exact field name or used with the include/exclude syntax for use with wildcards.  
+*  include('d*') - include all fields starting with "d"
+*  exclude('age') - include all fields except "age"
+*  include('*Name'), exclude('lastName') - include all fields that end with "Name" except "lastName"
 
 ### Examples:
-`SELECT * FROM bank WHERE age >30 AND gender = 'm'`
-<br>`SELECT * FROM bank/account ORDER BY balance DESC LIMIT 500`
-<br>`SELECT count(*),avg(balance) FROM bank/account`
+`SELECT * FROM bank WHERE age >30 AND gender = 'm'`  
+`SELECT * FROM bank/account ORDER BY balance DESC LIMIT 500`  
+`SELECT count(*),avg(balance) FROM bank/account`  
+`SELECT balance, include('*Name'), exclude('lastName') FROM bank`
