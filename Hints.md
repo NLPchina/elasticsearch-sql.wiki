@@ -9,11 +9,22 @@ select /*! YOUR_HINT*/ yourField from yourIndex
 ```sql
 SELECT /*! IGNORE_UNAVAILABLE */ * FROM index1,index2 
 ```
-* DOCS_WITH_AGGREGATION(number) 
-Use it if you want docs to return on aggregation query<br>
-It sets the size parameter on query to the number specified<br>
-Otherwise size will be zero<br>
-Example:
-```sql
-SELECT /*! DOCS_WITH_AGGREGATION(10) */ count(*) from account
-```
+* DOCS_WITH_AGGREGATION(arg0, arg1)  
+Use it if you want docs to return on aggregation query.  
+  * 0 Arguments: ```from``` set to ```0``` and ```size``` set to ```0```
+  * 1 Arguments: ```from``` set to ```0``` and ```size``` set from ```arg0```
+  * 2 Arguments: ```from``` set from ```arg0``` and ```size``` set from ```arg1```
+
+Examples:  
+  * ```{from: 0, size: 0}```  
+    ```sql
+    SELECT /*! DOCS_WITH_AGGREGATION() */ count(*) from account
+    ```
+  * ```{from: 0, size: 10}```  
+    ```sql
+    SELECT /*! DOCS_WITH_AGGREGATION(10) */ count(*) from account
+    ```
+  * ```{from: 10, size: 20}```  
+    ```sql
+    SELECT /*! DOCS_WITH_AGGREGATION(10, 20) */ count(*) from account
+    ```
