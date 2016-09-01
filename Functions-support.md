@@ -25,6 +25,7 @@ All features following require ES with groovy script enabled.
  * * 
  * /
  * %
+ * date_format
  
 ## Example
 
