@@ -28,3 +28,4 @@ You can also use ES functions in SQL.
 * [[Show Commands|Show Commands]]
 * [[Script Fields|Script Fields]]
 * [[NestedTypes support|NestedTypes queries]]
+* [[Union & Minus support|Union and Minus]]
