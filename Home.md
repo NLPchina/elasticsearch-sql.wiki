@@ -1,4 +1,4 @@
-#Welcome to the elasticsearch-sql wiki!
+# Welcome to the elasticsearch-sql wiki!
 
 With this plugin you can query elasticsearch using familiar SQL syntax. 
 You can also use ES functions in SQL.
