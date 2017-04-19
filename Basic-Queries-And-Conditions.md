@@ -1,11 +1,11 @@
-##Query
+## Query
 The basic query syntax is:<br>
  `SELECT fields from indexName WHERE conditions`
 <br><br>To query a specific type of an index use:<br>
 `SELECT fields from indexName/type WHERE conditions`
 <br><br>You can also query several types and indices at once, like this:<br>
 `SELECT fields from indexName/type1,indexName/type2 WHERE conditions`
-####Sql Statements
+#### SQL Statements
 *  SQL Select
 *  SQL Delete
 *  SQL Where
@@ -13,7 +13,7 @@ The basic query syntax is:<br>
 *  SQL Group By
 *  SQL Limit (default is 200)
 
-####Conditions:
+#### Conditions:
 *  SQL Like 
 *  SQL AND & OR
 *  SQL COUNT distinct
@@ -24,7 +24,7 @@ The basic query syntax is:<br>
 *  SQL now()
 *  SQL NOT 
 
-####Basic aggregations:
+#### Basic aggregations:
 *  SQL avg()
 *  SQL count()
 *  SQL last()
@@ -32,7 +32,7 @@ The basic query syntax is:<br>
 *  SQL min()
 *  SQL sum()
 
-####SQL Fields
+#### SQL Fields
 Fields can be listed out by exact field name or used with the include/exclude syntax for use with wildcards.  
 *  include('d*') - include all fields starting with "d"
 *  exclude('age') - include all fields except "age"
