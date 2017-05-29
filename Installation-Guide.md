@@ -41,11 +41,11 @@ save it to your computer and run:
 ./bin/elasticsearch-plugin install file:///home/yourFolder/elasticsearch-sql-5.4.0.0.zip
 ````
 + Use node to run site / just click on index.html (make sure to enable cors on elasticsearch.yml)
-1.  download [es-sql-site-standalone.zip](https://github.com/NLPchina/elasticsearch-sql/releases/download/5.0.1/es-sql-site-standalone.zip) and unzip it
+1.  download [es-sql-site-standalone.zip](https://github.com/NLPchina/elasticsearch-sql/releases/download/5.4.0.0/es-sql-site-standalone.zip) and unzip it
 2.  install node.js if you are not having one
 3.  run the following commands and then visit http://yourHost:8080  (You can change port under site_configuration.json)
 ```sh
-> cd site-server
-> npm install express --save
-> node node-server.js
+cd site-server
+npm install express --save
+node node-server.js
 ```
