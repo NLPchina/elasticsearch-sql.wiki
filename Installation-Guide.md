@@ -5,9 +5,10 @@ Versions
 
 | elasticsearch version | latest version | remarks                        | branch     |
 | --------------------- | -------------  | -----------------------------  | ---------- |
-| 1.X	                | 1.4.7          | tested against elastic 1.4-1.6 | master     |
+| 5.x	                | 5.4.0.0        | delete commands not supported  | master     |
 | 2.0.0                 | 2.0.2          | delete commands not supported  | elastic2.0 |
 | 2.1.0                 | 2.1.0          | delete commands not supported  | elastic2.1 |
+| 1.X                   | 1.4.7          | tested against elastic 1.4-1.6 | elastic1.x |
 
 ### Elasticsearch 1.X
 ````
@@ -33,3 +34,11 @@ save it to your computer and run:
 ````
 ./bin/plugin -u file:///home/yourFolder/elasticsearch-sql-1.4.7.zip --install sql
 ````
+
+for 5.x:
++ run
+````
+./bin/elasticsearch-plugin install file:///home/yourFolder/elasticsearch-sql-5.4.0.0.zip
+````
+
++ Use node to run site / just click on index.html (make sure to enable cors on elasticsearch.yml)
