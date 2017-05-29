@@ -6,8 +6,8 @@ Versions
 | elasticsearch version | latest version | remarks                        | branch     |
 | --------------------- | -------------  | -----------------------------  | ---------- |
 | 5.x	                | 5.4.0.0        | delete commands not supported  | master     |
-| 2.0.0                 | 2.0.2          | delete commands not supported  | elastic2.0 |
 | 2.1.0                 | 2.1.0          | delete commands not supported  | elastic2.1 |
+| 2.0.0                 | 2.0.2          | delete commands not supported  | elastic2.0 |
 | 1.X                   | 1.4.7          | tested against elastic 1.4-1.6 | elastic1.x |
 
 ### Elasticsearch 1.X
