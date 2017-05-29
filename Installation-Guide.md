@@ -45,7 +45,7 @@ save it to your computer and run:
 2.  install node.js if you are not having one
 3.  run the following commands and then visit http://yourHost:8080  (You can change port under site_configuration.json)
 ```sh
-cd site-server
-npm install express --save
-node node-server.js
+> cd site-server
+> npm install express --save
+> node node-server.js
 ```
