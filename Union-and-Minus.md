@@ -1,16 +1,16 @@
-###Union & Minus queries
+### Union & Minus queries
 For your convenience we implemented union and minus queries.
 We also implemented several strategies for how the minus takes place , you can choose strategy with hints.
 
 To use Union & Minus your first query field names should be the same as the second query field names<br>
 To achieve this you can use aliases if necessary <br>
 
-####Implementations
-#####Union  - Nothing sophisticated 
+#### Implementations
+##### Union  - Nothing sophisticated 
 Query first table for the limit on first query (default is 200) </br>
 Query the second table for the limit on second query (default is 200) </br>
 combine the results and send them to the client
-#####Minus 
+##### Minus 
 There are three implementations for minus queries:
  1. basic implementation <br>
 on basic implementation we run the first query on elasticsearch and add it to a set (we remove duplicates)
@@ -47,7 +47,7 @@ And than we finally return the set as hits.
     * put results from S' to S
    * return set S as hits
 
-###EXAMPLES
+### EXAMPLES
 
 1. union example (with alias):
 ```sql
