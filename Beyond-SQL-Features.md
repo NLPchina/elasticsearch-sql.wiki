@@ -8,7 +8,7 @@
 5. ES IDS syntax: `IDS_QUERY(type, ids..)`
 6. ES SCRIPTED_METRIC (read about it on Aggregations page)
 
-####examples
+#### examples
 `SELECT * FROM account where nickname is not missing`<br>
 `SELECT * FROM account where nickname is missing`<br>
 `SELECT * FROM account where name = IN_TERMS(hattie,alis)` <br>
