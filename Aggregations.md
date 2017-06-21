@@ -1,7 +1,7 @@
-##Elasticsearch-sql Aggregations
+## Elasticsearch-sql Aggregations
 
 We support several elasticsearch aggregations
-####Metrics
+#### Metrics
 * min
 * max
 * sum
@@ -15,7 +15,7 @@ just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
 
 
 
-####buckets
+#### buckets
 1. terms aggregation 
  * Use group by fieldName , you can also put multiple fields
  * examples<br>
