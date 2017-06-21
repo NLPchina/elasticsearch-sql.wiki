@@ -1,8 +1,8 @@
-##Geographic Queries
+## Geographic Queries
 Elasticsearch-sql supports all elastic spatial filters , we also support the geo hash grid aggregations.
 
-###Filters
-#####Use them in WHERE conditions
+### Filters
+##### Use them in WHERE conditions
 1. **Bounding box** filter (works on points)
  * [elastic api link](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-geo-bounding-box-filter.html)
  * Syntax <br>
@@ -41,7 +41,7 @@ GEO_CELL(fieldName,longitude,latitude,precision,neighbors(optional))
 `SELECT * FROM locations WHERE GEO_CELL(center,100.5,0.50001,7)`OR<br>
 `SELECT * FROM locations WHERE GEO_CELL(center,100.5,0.50001,7,true)`
 
-###Aggregation
+### Aggregation
 GeoHash aggregation support
 * [elastic api](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-bucket-geohashgrid-aggregation.html)
 * Syntax <br>
