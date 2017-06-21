@@ -1,9 +1,9 @@
-##Highlights
+## Highlights
 Read about highlights [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-request-highlighting.html)
 
 **On 1.x version it will only work on queries so make sure you order by _score**
 
-####How to use?
+#### How to use?
  * put the field that you want to highlight on an hint <br>
   ``` /*! HIGHLIGHT(fieldName,option1 : value1, option2 : value2)*/ ```
  * Have more than one field? just add more hints
