@@ -1,4 +1,4 @@
-##Elasticsearch-sql scroll
+## Elasticsearch-sql scroll
 In elasticsearch-sql you can use the scan & scroll feature to retrieve large numbers of documents from Elasticsearch efficiently.
 Read about Scan and scroll on [elasticsearch official guide](https://www.elastic.co/guide/en/elasticsearch/guide/current/scan-scroll.html)
 ### How to use?
