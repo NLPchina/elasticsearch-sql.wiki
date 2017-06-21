@@ -1,4 +1,4 @@
-##Show Commands
+## Show Commands
 Show commands is just a wrapper for the mapping request.<br>
 But using it on the web interface give you information about what are the indices in your cluster, which types they contains and what is the mapping for each type.
 
