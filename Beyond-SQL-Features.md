@@ -7,6 +7,7 @@
 4. ES TERMS/TERM
 5. ES IDS syntax: `IDS_QUERY(type, ids..)`
 6. ES SCRIPTED_METRIC (read about it on Aggregations page)
+7. ES QUERY_STRING
 
 #### examples
 `SELECT * FROM account where nickname is not missing`<br>
@@ -17,3 +18,4 @@
 `SELECT stats(age) FROM account` <br>
 `SELECT extended_stats(age) FROM account` <br>
 `SELECT percentiles(age) FROM accounts`
+`select address from bank where q= query('address:880 Holmes Lane') limit 3`
