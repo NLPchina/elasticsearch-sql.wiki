@@ -17,5 +17,5 @@
 `SELECT * FROM account where _id = IDS_QUERY(account,1,2,5)` <br>
 `SELECT stats(age) FROM account` <br>
 `SELECT extended_stats(age) FROM account` <br>
-`SELECT percentiles(age) FROM accounts`
-`select address from bank where q= query('address:880 Holmes Lane') limit 3`
+`SELECT percentiles(age) FROM accounts` <br>
+`SELECT address FROM bank where q=query('address:880 Holmes Lane')`
