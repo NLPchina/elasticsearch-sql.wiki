@@ -19,5 +19,4 @@
 `SELECT extended_stats(age) FROM account` <br>
 `SELECT percentiles(age) FROM accounts` <br>
 `SELECT address FROM bank where q=query('address:880 Holmes Lane')` <br>
-`SELECT address FROM bank where q=query('address:880 Holmes Lane')`
 `SELECT * FROM dog where dog_name = REGEXP_QUERY('sn.*', 'INTERSECTION|COMPLEMENT|EMPTY', 10000)`
