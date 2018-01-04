@@ -1,10 +1,16 @@
 ## Query
 The basic query syntax is:<br>
- `SELECT fields from indexName WHERE conditions`
+ ```sql
+ SELECT fields from indexName WHERE conditions
+ ```
 <br><br>To query a specific type of an index use:<br>
-`SELECT fields from indexName/type WHERE conditions`
+```sql
+SELECT fields from indexName/type WHERE conditions
+```
 <br><br>You can also query several types and indices at once, like this:<br>
-`SELECT fields from indexName/type1,indexName/type2 WHERE conditions`
+```sql
+SELECT fields from indexName/type1,indexName/type2 WHERE conditions
+```
 #### SQL Statements
 *  SQL Select
 *  SQL Delete
@@ -39,7 +45,9 @@ Fields can be listed out by exact field name or used with the include/exclude sy
 *  include('*Name'), exclude('lastName') - include all fields that end with "Name" except "lastName"
 
 ### Examples:
-`SELECT * FROM bank WHERE age >30 AND gender = 'm'`  
-`SELECT * FROM bank/account ORDER BY balance DESC LIMIT 500`  
-`SELECT count(*),avg(balance) FROM bank/account`  
-`SELECT balance, include('*Name'), exclude('lastName') FROM bank`
+```sql
+SELECT * FROM bank WHERE age >30 AND gender = 'm'
+SELECT * FROM bank/account ORDER BY balance DESC LIMIT 500
+SELECT count(*),avg(balance) FROM bank/account
+SELECT balance, include('*Name'), exclude('lastName') FROM bank
+```
