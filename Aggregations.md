@@ -19,10 +19,10 @@ just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
 1. terms aggregation 
  * Use group by fieldName , you can also put multiple fields
  * examples<br>
- ```sql
- SELECT COUNT(*) FROM account GROUP BY gender 
- SELECT COUNT(*) FROM account GROUP BY gender, age
- ```
+   ```sql
+   SELECT COUNT(*) FROM account GROUP BY gender 
+   SELECT COUNT(*) FROM account GROUP BY gender, age
+   ```
 2. multiple aggregations
  * Use group by (fieldName),(fieldName, fieldName)
  * Each field in parenthesis is given its own aggregation
