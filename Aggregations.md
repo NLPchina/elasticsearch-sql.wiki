@@ -61,7 +61,7 @@ just use like this on numeric fields: `SELECT stats(age) FROM account`<br>
  Works only when enabled on elastic configuration. read more about it  [here](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-aggregations-metrics-scripted-metric-aggregation.html)<br>
 Syntax:<br>
 ```sql
-SELECT scripted_metric('map_script'='yourMapScript','init_script'='yourInitScript','combine_script'='yourCombineScript','reduce_script'='yourReduceScript',) FROM index
+SELECT scripted_metric('map_script'='yourMapScript','init_script'='yourInitScript','combine_script'='yourCombineScript','reduce_script'='yourReduceScript') FROM index
 ```
 You can use x_script_file or x_script_id if you usually store them. <br>
 You must provide map_script. <br>
