@@ -3,11 +3,11 @@ The basic query syntax is:<br>
  ```sql
  SELECT fields from indexName WHERE conditions
  ```
-<br><br>To query a specific type of an index use:<br>
+To query a specific type of an index use:<br>
 ```sql
 SELECT fields from indexName/type WHERE conditions
 ```
-<br><br>You can also query several types and indices at once, like this:<br>
+You can also query several types and indices at once, like this:<br>
 ```sql
 SELECT fields from indexName/type1,indexName/type2 WHERE conditions
 ```
