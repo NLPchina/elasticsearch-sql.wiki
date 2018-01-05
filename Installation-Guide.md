@@ -3,12 +3,13 @@
 Versions
 ------------
 
-| elasticsearch version | latest version | remarks                        | branch     |
-| --------------------- | -------------  | -----------------------------  | ---------- |
-| 5.x	                | 5.4.0.0        | delete commands not supported  | master     |
-| 2.1.0                 | 2.1.0          | delete commands not supported  | elastic2.1 |
-| 2.0.0                 | 2.0.2          | delete commands not supported  | elastic2.0 |
-| 1.X                   | 1.4.7          | tested against elastic 1.4-1.6 | elastic1.x |
+| elasticsearch version | latest version | remarks                        | branch       |
+| --------------------- | -------------  | -----------------------------  | ------------ |
+| 6.x	                | 6.1.1.1        |                                | master       |
+| 5.x	                | 5.6.5.1        | delete commands not supported  | elastic5.6.5 |
+| 2.1.0                 | 2.1.0          | delete commands not supported  | elastic2.1   |
+| 2.0.0                 | 2.0.2          | delete commands not supported  | elastic2.0   |
+| 1.X                   | 1.4.7          | tested against elastic 1.4-1.6 | elastic1.x   |
 
 ### Elasticsearch 1.X
 ````
@@ -35,10 +36,10 @@ save it to your computer and run:
 ./bin/plugin -u file:///home/yourFolder/elasticsearch-sql-1.4.7.zip --install sql
 ````
 
-### For 5.x:
+### For 5.x/6.x:
 + run
 ````
-./bin/elasticsearch-plugin install file:///home/yourFolder/elasticsearch-sql-5.4.0.0.zip
+./bin/elasticsearch-plugin install file:///home/yourFolder/elasticsearch-sql-x.x.x.x.zip
 ````
 + Use node to run site / just click on index.html (make sure to enable cors on elasticsearch.yml)
 1.  download [es-sql-site-standalone.zip](https://github.com/NLPchina/elasticsearch-sql/releases/download/5.4.0.0/es-sql-site-standalone.zip) and unzip it, or you can install [sql site chrome extension](https://github.com/shi-yuan/elasticsearch-sql-site-chrome)
