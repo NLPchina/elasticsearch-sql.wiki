@@ -5,13 +5,21 @@ Read about how to turn this option on and more about it [here](https://www.elast
 
 ### Syntax And Examples
 1. for simple binary operation script (works with fields and literals) just use: <br> `select field1 + field2 from indexName where.. `  <br>
-`select field1 - 3 from indexName where.. ` <br>
+```sql
+select field1 - 3 from indexName where.. 
+```
 or in aggregation <br>
-`select avg(insertion_time - recieved_time) from dataIndex `
+```sql
+select avg(insertion_time - recieved_time) from dataIndex 
+```
 2. for more complex script: <br>
-`select script('fieldReturnName','yourGroovyScript') ,moreFields from indexName where ...`
+```sql
+select script('fieldReturnName','yourGroovyScript') ,moreFields from indexName where ...
+```
 3. if you want to change the language use: <br>
-`select script('fieldReturnName','language','yourLangScript') `
+```sql
+select script('fieldReturnName','language','yourLangScript') 
+```
 
 **To escape ' just use \'**
 
