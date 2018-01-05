@@ -36,30 +36,31 @@ Queries second table (with scroll if second table limit is more than 10k) and fo
  * use this hint if you want to make sure the join will be with nested loops implementation.<br>
  if not all combined conditions are EQUAL it will use Nested Loops anyway
  * example <br>
-            ` SELECT /*! USE_NL */ c.gender , h.name,h.words 
-                FROM got/chars c 
-                JOIN %s/house h ON h.name = c.house`
+   ```sql
+   SELECT /*! USE_NL */ c.gender , h.name,h.words FROM got/chars c JOIN %s/house h ON h.name = c.house
+   ```
 
 2. HASH_WITH_TERMS_FILTER
  * use this Optimization if the 2nd table have lot of values and 1st table has low amount of unique values on join conditions
  * works only on HASH JOIN implementaion
  * example (will query elastic for dogs with filter age>1 and holdersName in (names from first fetch) ) <br>
-  `SELECT /*! HASH_WITH_TERMS_FILTER*/ a.firstname ,a.lastname , a.gender ,d.name  FROM people a 
-                JOIN dog d on d.holdersName = a.firstname
-                WHERE  (a.age > 10 OR a.balance > 2000)
-                AND d.age > 1 `
+   ```sql
+   SELECT /*! HASH_WITH_TERMS_FILTER*/ a.firstname ,a.lastname , a.gender ,d.name  FROM people a JOIN dog d on d.holdersName = a.firstname WHERE  (a.age > 10 OR a.balance > 2000) AND d.age > 1 
+   ```
 3. JOIN_TABLES_LIMIT(firstLimit,secondLimit) deafult is 200,200
  * use this hint to limit results fetched from each table, use null for no limit. <br>
    if you want to limit combined results , just use LIMIT on query.
  * example (will only fetch 2 houses ) <br> 
-  `select /*! JOIN_TABLES_LIMIT(null,2) */ c.name.firstname,c.parents.father , h.name,h.words 
-   from got/char c JOIN got/house h `
+   ```sql
+   select /*! JOIN_TABLES_LIMIT(null,2) */ c.name.firstname,c.parents.father , h.name,h.words from got/char c JOIN got/house h 
+   ```
 4. NL_MULTISEARCH_SIZE(multiSize) , default is 100<br> 
  * use this hint to change the multisearch size on nested loops query. read about multisearch ![here](https://www.elastic.co/guide/en/elasticsearch/reference/current/search-multi-search.html)  
  * works only on NL , you can combine it with USE_NL hint
  * example:<br>
- ` SELECT /*! USE_NL*/ /*! NL_MULTISEARCH_SIZE(2)*/ c.name.firstname,c.parents.father , h.name 
-    FROM got got/char c JOIN got/house h `
+   ```sql
+   SELECT /*! USE_NL*/ /*! NL_MULTISEARCH_SIZE(2)*/ c.name.firstname,c.parents.father , h.name FROM got got/char c JOIN got/house h 
+   ```
 
 #### Example from UI
 ![join](https://cloud.githubusercontent.com/assets/2933669/9706301/ea995aec-54e9-11e5-97b7-a7615bc5c34a.png)
