@@ -25,8 +25,7 @@ SELECT * FROM myIndex where nested('comments', comments.message = 'hello' and co
 * **Simple term aggregation** <br>
 Wrap the string field with nested function
 ```sql
-SELECT count(*) as numOfComments FROM myIndex where nested(comments.age) > now-1d
-GROUP BY nested(comments.author)
+SELECT count(*) as numOfComments FROM myIndex where nested(comments.age) > now-1d GROUP BY nested(comments.author)
 ```
 * **Metric aggregations**<br>
 Just wrap the nested field with nested function
@@ -37,8 +36,7 @@ SELECT sum(nested(comments.likes)) as sumOfInnerLikes FROM myIndex
  Add the **'nested'** option like this:
 the value  should be the nested path.
 ```sql
-select count(*) from index
-group by date_histogram('field'='message.date','interval'='1d','alias'='day', 'nested' ='message')
+select count(*) from index group by date_histogram('field'='message.date','interval'='1d','alias'='day', 'nested' ='message')
 ```
 ### Reverse nested aggregations
 Read about the need for reverse-nested aggregation [here](https://www.elastic.co/guide/en/elasticsearch/reference/2.0/search-aggregations-bucket-reverse-nested-aggregation.html)
