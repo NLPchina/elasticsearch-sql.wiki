@@ -4,8 +4,9 @@ Read about how to turn this option on and more about it [here](https://www.elast
 
 
 ### Syntax And Examples
-1. for simple binary operation script (works with fields and literals) just use: <br> `select field1 + field2 from indexName where.. `  <br>
+1. for simple binary operation script (works with fields and literals) just use: 
 ```sql
+select field1 + field2 from indexName where.. 
 select field1 - 3 from indexName where.. 
 ```
 or in aggregation <br>
