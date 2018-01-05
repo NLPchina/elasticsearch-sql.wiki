@@ -36,7 +36,7 @@ save it to your computer and run:
 ./bin/plugin -u file:///home/yourFolder/elasticsearch-sql-1.4.7.zip --install sql
 ````
 
-### Elasticsearch 5.x/6.x:
+### Elasticsearch 5.x/6.x
 + run
 ````
 ./bin/elasticsearch-plugin install file:///home/yourFolder/elasticsearch-sql-x.x.x.x.zip
