@@ -20,6 +20,10 @@ SELECT * FROM myIndex where nested(comments.message,'comments')='hello'
 ```sql
 SELECT * FROM myIndex where nested('comments', comments.message = 'hello' and comments.likes > 3)
 ```
+  `nested('nested_path',where condition,inner_hits)` for example:<br>
+```sql
+SELECT * FROM myIndex where nested('comments', comments.message = 'hello' and comments.likes > 3,'{"from":0}')
+```
 
 ### Aggregate on nested fields
 * **Simple term aggregation** <br>
