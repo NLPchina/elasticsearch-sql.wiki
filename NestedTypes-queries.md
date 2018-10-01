@@ -16,11 +16,11 @@ SELECT * FROM myIndex where nested(comments.message,'comments')='hello'
 ```
 
 * Complex Query (more than one field)<br>
- The syntax is simply `nested('nested_path',where condition)` for example:<br>
+ - The syntax is simply `nested('nested_path',where condition)` for example:<br>
 ```sql
 SELECT * FROM myIndex where nested('comments', comments.message = 'hello' and comments.likes > 3)
 ```
-  `nested('nested_path',where condition,inner_hits)` for example:<br>
+ - `nested('nested_path',where condition,inner_hits)` for example:<br>
 ```sql
 SELECT * FROM myIndex where nested('comments', comments.message = 'hello' and comments.likes > 3,'{"from":0}')
 ```
