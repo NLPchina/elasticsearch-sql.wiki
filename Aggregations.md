@@ -47,7 +47,7 @@ We support several elasticsearch aggregations
  * alias is optional
  * example<br>
    ```sql
-   SELECT online FROM online GROUP BY date_histogram(field='insert_time','interval'='1d','alias'='yourAlias')
+   SELECT online FROM online GROUP BY date_histogram(field='insert_time','interval'='1d','alias'='yourAlias','extended_bounds'='1547083500000:1547343000000',format='epoch_millis')
    ```
 5. date range aggregation
  * put your fieldName and special intervals with format <br>
