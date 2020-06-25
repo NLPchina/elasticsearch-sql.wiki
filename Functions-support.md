@@ -26,6 +26,14 @@ All features following require ES with groovy script enabled.
  * /
  * %
  * date_format
+ * coalesce
+ * min_bw
+ * max_bw
+ * case_new
+ * if
+ * percentile_ranks
+ * movingavg
+ * rollingstd
  
 ## Example
 
@@ -73,5 +81,26 @@ FROM twitter2
 where ty='buffer' and day='20160815' and domain='baidu.com' 
 group by nt 
 order by cvalue 
- 
+
+
+SELECT name, coalesce(age2, age1) as myAge from mytest  LIMIT 0, 1
+
+
+SELECT name, max_bw(age1, age2) as maxAge from mytest  LIMIT 0, 10
+
+
+select name, case_new(age<=1, 'LOW', age=2, 'SENIOR', age>=3, 'HIGH',  default, '未知1') as myAge from bank  LIMIT 0, 10
+
+
+select  name, if(age <= 18, 'Y', 'O') as myGender from bank  LIMIT 0, 10
+
+
+SELECT percentile_ranks(age, 3, 8, 12, alias=rankAge) FROM bank
+
+
+SELECT income / 10 AS myincome, sum(income / 10) AS incomeSum, movingavg(field=incomeSum,window=3,alias=incomeSume_avg) FROM bank3   GROUP BY dhg(field=insert_time, 'interval'=1d, alias=insert_time_dhg) ORDER BY insert_time ASC LIMIT 10
+
+
+
+SELECT income / 10 AS myincome, sum(income / 10) AS incomeSum, rollingstd(field=incomeSum,window=2,alias=incomeSume_avg) FROM bank3   GROUP BY dhg(field=insert_time, 'interval'=1d, alias=insert_time_dhg) ORDER BY insert_time ASC LIMIT 10
 ```
