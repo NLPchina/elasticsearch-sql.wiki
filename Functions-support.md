@@ -20,11 +20,11 @@ All features following require ES with groovy script enabled.
  * round
  * sqrt
  * concat_ws
- * +
- * -
- * * 
- * /
- * %
+ * `+`
+ * `-`
+ * `*` 
+ * `/`
+ * `%`
  * date_format
  * coalesce
  * min_bw
