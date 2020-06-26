@@ -51,4 +51,5 @@ SELECT * FROM bank/account ORDER BY balance DESC LIMIT 500
 SELECT count(*),avg(balance) FROM bank/account
 SELECT balance, include('*Name'), exclude('lastName') FROM bank
 SELECT * FROM ['888afc4c-1b45-4e2b-bac7-e51635bd5f70-888afc4c-1b45-4e2b-bac7-e51635bd5f70-abc'] WHERE ['last name']='bar'
+SELECT count(age) as ageCnt, avg(age) as ageAvg FROM bank GROUP BY gender HAVING ageAvg >= 4 and ageCnt >= 5 order by ageCnt desc
 ```
