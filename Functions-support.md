@@ -34,6 +34,7 @@ All features following require ES with groovy script enabled.
  * percentile_ranks
  * movingavg
  * rollingstd
+ * parse
  
 ## Example
 
@@ -103,4 +104,8 @@ SELECT income / 10 AS myincome, sum(income / 10) AS incomeSum, movingavg(field=i
 
 
 SELECT income / 10 AS myincome, sum(income / 10) AS incomeSum, rollingstd(field=incomeSum,window=2,alias=incomeSume_avg) FROM bank3   GROUP BY dhg(field=insert_time, 'interval'=1d, alias=insert_time_dhg) ORDER BY insert_time ASC LIMIT 10
+
+
+
+SELECT parse(hobby, '(?\\S+)球', 'NOT_MATCH') AS ballType, COUNT(_index) FROM bank GROUP BY ballType
 ```
