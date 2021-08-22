@@ -35,6 +35,9 @@ All features following require ES with groovy script enabled.
  * movingavg
  * rollingstd
  * parse
+ * now
+ * date
+ * date_add
  
 ## Example
 
@@ -108,4 +111,7 @@ SELECT income / 10 AS myincome, sum(income / 10) AS incomeSum, rollingstd(field=
 
 
 SELECT parse(hobby, '(?\\S+)球', 'NOT_MATCH') AS ballType, COUNT(_index) FROM bank GROUP BY ballType
+
+
+select * from myindex where time >= date(date_add(date(now()), interval -100 day)) and time <= now()
 ```
